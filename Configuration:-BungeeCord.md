@@ -36,9 +36,10 @@ formats:
 
 ### `channels`
 This section is used to configure every server's channels
-**`prefix`** - what is the prefix in the formats
-**`localRadius`** - how large is the radius of local messages (in blocks)
-**`defaultChannel`** - what is the default channel of the server
+* **`prefix`** - what is the prefix in the formats
+* **`localRadius`** - how large is the radius of local messages (in blocks)
+* **`defaultChannel`** - what is the default channel of the server
+
 ###### Example
 ```YAML
 channels:
