@@ -11,7 +11,7 @@ This is a list of commands
 
 ***
 
-##### `/server [message]` 
+##### `/serverchannel [message]` 
 **Permission:** `masuitechat.channel.server` - permission to speak on server channel
 
 **Description:** Change current channel to server. If there is a `message` specified, the message will be sent to this channel.
