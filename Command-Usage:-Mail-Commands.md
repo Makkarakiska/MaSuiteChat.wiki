@@ -26,6 +26,6 @@ This is a list of commands
 ***
 
 ##### `/mail read` 
-**Permission:** * `masuitechat.mail.read` - permission to read mail.
+**Permission:** `masuitechat.mail.read` - permission to read mail.
 
 **Description:** This command is used to read unseen mails.
