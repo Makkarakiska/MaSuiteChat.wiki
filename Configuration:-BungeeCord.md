@@ -1,6 +1,6 @@
 **Configuration files on BungeeCord side**
 
-These files are used to configure MaSuiteTeleports.
+These files are used to configure MaSuiteChat.
 
 | File contents  | Location |
 | ------------- | ------------- |
