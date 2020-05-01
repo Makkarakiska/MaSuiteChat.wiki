@@ -9,8 +9,8 @@ These files are used to configure MaSuiteTeleports.
 
 # Index
 ### `chat.yml`
-* [`formats`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-per-warp-permission)
-* [`channels`](https://github.com/masagameplay/MaSuiteTeleports/wiki/Configuration:-BungeeCord#enable-per-warp-permission)
+* [`formats`](https://github.com/masagameplay/MaSuiteChat/wiki/Configuration:-BungeeCord#formats)
+* [`channels`](https://github.com/masagameplay/MaSuiteChat/wiki/Configuration:-BungeeCord#channels)
 ***
 
 ### `formats`
