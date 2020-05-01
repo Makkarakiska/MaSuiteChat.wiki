@@ -5,6 +5,7 @@
 * [Command Usage](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage)
     * [General Commands](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-General)
     * [Channel Commands](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Channel-Commands)
+    * [Channel Commands](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Private-Messaging)
 * [Permissions](https://github.com/masagameplay/MaSuiteChat/wiki/Permissions)
 * Configuration
     * [BungeeCord](https://github.com/masagameplay/MaSuiteChat/wiki/Configuration:-BungeeCord)
