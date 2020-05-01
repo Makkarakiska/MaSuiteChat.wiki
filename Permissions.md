@@ -10,7 +10,7 @@ These permissions are used across MaSuiteChat. For detailed usage please check [
 | masuitechat.nick.other | [`/nick and /resetnick command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-General#nick-nick-player) |
 | masuitechat.channel.global| [`/global command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Channel-Commands#global-message) |
 | masuitechat.channel.server| [`/serverchannel command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Channel-Commands#serverchannel-message) |
-| masuitechat.channel.local | [`/local command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Channel-Commands#local -message) |
+| masuitechat.channel.local | [`/local command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Channel-Commands#local-message) |
 | masuitechat.channel.staff| [`/staff command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Channel-Commands#staff-message) |
 | masuitechat.mail.sendall | [`/mail sendall command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Mail-Commands#mail-sendall-message) |
 | masuitechat.mail.send| [`/mail send command`](https://github.com/masagameplay/MaSuiteChat/wiki/Command-Usage:-Mail-Commands#mail-send-player-message) |
